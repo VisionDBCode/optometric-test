@@ -1,0 +1,44 @@
+Optometric Technician Assessment Test README
+Project Overview This project is an online multiple-choice assessment test designed for evaluating candidates for entry-level optometric technician positions. The test assesses emotional maturity, basic math skills, and desire to grow through 10 questions. It includes a start button to begin the test, a timer, input fields for candidate details (name, email, date, and email to submit results), and functionality to email the results upon submission.
+The test is implemented as a single HTML file with embedded CSS and JavaScript. It uses EmailJS for sending results emails.
+Key Features
+● Start button: Reveals the test form and starts the timer.
+● Timer: Tracks time taken to complete the test.
+● Questions: 10 multiple-choice questions covering the three competencies.
+● Submission: Allows submission even if questions are unanswered (marked as "Not answered" in results).
+● Warnings: Bold warning that the test must be submitted once started, and a reminder to check answers before submitting.
+● Results: Emails candidate details, answers (with correct/preferred indicators), score, time taken, and submission timestamp to the specified email.
+● Auto-filled date: Defaults to the current date.
+Requirements
+● Web browser: Any modern browser (Chrome, Firefox, Safari, etc.).
+● EmailJS account: Required for email functionality (free tier available).
+● Hosting: Deploy on a web server supporting HTTPS (e.g., GitHub Pages, Netlify, InfinityFree).
+Setup Instructions
+1. EmailJS Configuration:
+○ Sign up at https://www.emailjs.com and create a free account.
+○ Add an email service (e.g., Gmail or SMTP provider like Zoho Mail).
+○ Create an email template with placeholders: {name}, {email}, {date}, {results_email}, {answers}, {time_taken}. Example Template: Subject: Optometric Technician Assessment Test Results Body: Name: {{name}} Email: {{email}} Date: {{date}} Submitted to: {{results_email}} Time Taken: {{time_taken}} {{answers}}
+○ Update the JavaScript in the HTML file:
+▪ Replace "YOUR_USER_ID" in emailjs.init("YOUR_USER_ID").
+▪ Replace "YOUR_SERVICE_ID" and "YOUR_TEMPLATE_ID" in emailjs.send('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', {...}).
+2. Hosting:
+○ Save the file as "Optometric Technician Assessment Test.html".
+○ Host on a free service like GitHub Pages:
+▪ Create a GitHub repository.
+▪ Upload the HTML file.
+▪ Enable GitHub Pages in repository settings.
+▪ Access at https://.github.io//.
+○ Alternatively, use Netlify: Drag and drop the file for deployment.
+3. Usage:
+○ Open the hosted URL in a browser.
+○ Click "Start Test" to begin.
+○ Fill in details and answer questions.
+○ Submit to send results via email.
+○ Results include score (out of 10) and answer details.
+Customization
+● Modify CSS for branding (e.g., colors, fonts).
+● Adjust questions or add more via HTML edits.
+● For alternative email: Uncomment the Node.js backend code and deploy on a server (requires Node.js setup).
+License This project is licensed under a custom restrictive license. See LICENSE.txt for details. Usage is limited to the account holder of visiondbcode@yahoo.com and institutions with express permission from the originator.
+Contact For questions or permissions, contact visiondbcode@yahoo.com.
+Last Updated: August 12, 2025
